@@ -1,0 +1,160 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f7;
+    color: #333;
+}
+
+header {
+    background-color: #17202a;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin-bottom: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #f1c40f;
+}
+
+section {
+    padding: 60px 10%;
+    text-align: center;
+}
+
+.home {
+    background-color: #d6eaf8;
+    padding: 100px 10%;
+}
+
+.home h2 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.home span {
+    color: #2874a6;
+}
+
+.home p {
+    margin: 20px auto;
+    max-width: 650px;
+    line-height: 1.7;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #2874a6;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+h2 {
+    color: #21618c;
+    margin-bottom: 25px;
+}
+
+.card {
+    background-color: white;
+    padding: 25px;
+    margin: 15px auto;
+    max-width: 550px;
+    border-radius: 10px;
+    box-shadow: 0 0 8px #bbb;
+}
+
+.card h3 {
+    color: #2874a6;
+    margin-bottom: 10px;
+}
+
+.skills {
+    max-width: 600px;
+    margin: auto;
+    text-align: left;
+}
+
+.progress {
+    background-color: #ddd;
+    height: 12px;
+    border-radius: 10px;
+    margin: 10px 0 20px;
+}
+
+.progress div {
+    background-color: #2874a6;
+    height: 12px;
+    border-radius: 10px;
+}
+
+input, textarea {
+    display: block;
+    width: 100%;
+    max-width: 550px;
+    padding: 12px;
+    margin: 15px auto;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+textarea {
+    height: 120px;
+}
+
+button {
+    background-color: #2874a6;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover, .btn:hover {
+    background-color: #154360;
+}
+
+footer {
+    background-color: #17202a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    line-height: 1.8;
+}
+
+@media (max-width: 600px) {
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    section {
+        padding: 40px 5%;
+    }
+
+    .home h2 {
+        font-size: 27px;
+    }
+}
